@@ -1,0 +1,32 @@
+# Sensitive user profiles & credentials
+profiles.json
+uploads/
+*.pdf
+
+# Chrome session & browser profiles
+.chrome_profile/
+*.session
+
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+linkedin_bot.log
+
+# Sessions and runtime output
+sessions/
+scratch/
+{frontend,backend}/
+
+# Node & UI dependencies / build output
+ui/node_modules/
+node_modules/
+ui/dist/
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
+.env

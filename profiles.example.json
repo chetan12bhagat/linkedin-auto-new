@@ -1,0 +1,24 @@
+[
+  {
+    "id": "sample-profile-id-1",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@example.com",
+    "password": "your_linkedin_password",
+    "phone": "1234567890",
+    "city": "San Francisco",
+    "country": "United States",
+    "linkedin_url": "https://www.linkedin.com/in/johndoe",
+    "github": "https://github.com/johndoe",
+    "website": "https://johndoe.dev",
+    "years_experience": "3",
+    "experience_level": "mid-senior",
+    "education_level": "bachelor",
+    "expected_salary": "100000",
+    "gpa": "3.8",
+    "headline": "Full Stack Developer",
+    "summary": "Passionate developer building scalable web applications.",
+    "resume_path": "",
+    "resume_name": ""
+  }
+]
